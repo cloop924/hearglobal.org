@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HearGlobal LLC - Products</title>
+    <meta name="description" content="Products from HearGlobal LLC: HearThai Academy, the complete self-paced Thai course at academy.hearthai.app, plus the HearThai and ExploreThai apps.">
     <style>
         :root {
             --primary: #0071e3;
@@ -289,6 +290,48 @@
             margin-left: 20px;
         }
     </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hearglobal.org/#org",
+      "name": "HearGlobal LLC",
+      "url": "https://hearglobal.org/",
+      "description": "HearGlobal LLC builds audio-first language learning products, including HearThai Academy and the HearThai app.",
+      "sameAs": [
+        "https://academy.hearthai.app/",
+        "https://www.facebook.com/HearThaiAcademy",
+        "https://www.instagram.com/hearthaiacademy",
+        "https://www.youtube.com/@hearthaiacademy"
+      ],
+      "owns": [
+        {
+          "@type": "WebSite",
+          "@id": "https://academy.hearthai.app/#website",
+          "name": "HearThai Academy",
+          "url": "https://academy.hearthai.app/",
+          "description": "HearThai Academy is the complete self-paced Thai course from HearGlobal LLC: learn Thai by ear with 25,000+ words and phrases, sentences, scenarios and games."
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "HearThai",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "iOS"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hearglobal.org/#website",
+      "name": "HearGlobal LLC",
+      "url": "https://hearglobal.org/",
+      "publisher": { "@id": "https://hearglobal.org/#org" }
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -312,6 +355,23 @@
     <div class="product-grid">
 
         <div class="product-row">
+            <div class="product-content">
+                <span class="badge">The Complete Thai Course</span>
+                <h2>HearThai Academy</h2>
+                <p class="desc">
+                    The full Thai school, from your first words to real conversation.
+                    HearThai Academy is a structured, self-paced course built on the largest
+                    premium Thai-audio library &mdash; 25,000+ words and phrases, whole sentences,
+                    scenarios and games, all learned by ear. Start free in your browser.
+                </p>
+                <a href="https://academy.hearthai.app/" class="btn-download">Visit HearThai Academy</a>
+            </div>
+            <div class="product-visual">
+                <img src="academy.png" alt="HearThai Academy" class="app-icon">
+            </div>
+        </div>
+
+        <div class="product-row" style="margin-top: 40px;">
             <div class="product-content">
                 <span class="badge">Language Learning</span>
                 <h2>HearThai</h2>

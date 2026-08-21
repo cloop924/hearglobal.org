@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HearGlobal LLC - About</title>
+    <meta name="description" content="About HearGlobal LLC - the team behind HearThai Academy, the complete self-paced Thai course, and the HearThai audio-learning apps.">
     <style>
         :root { --primary: #0071e3; --dark: #1d1d1f; --light: #f5f5f7; --white: #ffffff; --gray: #86868b; }
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,6 +37,48 @@
         .footer-content { max-width: 980px; margin: 0 auto; font-size: 12px; color: var(--gray); display: flex; justify-content: space-between; }
         .footer-content a { color: var(--dark); text-decoration: none; margin-left: 20px; }
     </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hearglobal.org/#org",
+      "name": "HearGlobal LLC",
+      "url": "https://hearglobal.org/",
+      "description": "HearGlobal LLC builds audio-first language learning products, including HearThai Academy and the HearThai app.",
+      "sameAs": [
+        "https://academy.hearthai.app/",
+        "https://www.facebook.com/HearThaiAcademy",
+        "https://www.instagram.com/hearthaiacademy",
+        "https://www.youtube.com/@hearthaiacademy"
+      ],
+      "owns": [
+        {
+          "@type": "WebSite",
+          "@id": "https://academy.hearthai.app/#website",
+          "name": "HearThai Academy",
+          "url": "https://academy.hearthai.app/",
+          "description": "HearThai Academy is the complete self-paced Thai course from HearGlobal LLC: learn Thai by ear with 25,000+ words and phrases, sentences, scenarios and games."
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "HearThai",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "iOS"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hearglobal.org/#website",
+      "name": "HearGlobal LLC",
+      "url": "https://hearglobal.org/",
+      "publisher": { "@id": "https://hearglobal.org/#org" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
