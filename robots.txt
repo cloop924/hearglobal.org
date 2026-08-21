@@ -1,0 +1,10 @@
+# hearglobal.org — HearGlobal LLC
+# NOTE: Cloudflare prepends its own "Managed content" block (Content-Signal header +
+# AI-crawler Disallows) to this file at the edge. Googlebot merges same-agent groups
+# (RFC 9309), so the rules below still bind. Curl the LIVE file to see what crawlers get:
+#   curl -s https://hearglobal.org/robots.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hearglobal.org/sitemap.xml
